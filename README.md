@@ -25,3 +25,4 @@ Offline-only notes app with multi-user support.
 npx create-expo-app OfflineNotesApp
 cd OfflineNotesApp
 # OfflineNotesApp
+# OfflineNotesApp
